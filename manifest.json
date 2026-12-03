@@ -1,0 +1,490 @@
+{
+  "name": "Nuvio-IN",
+  "version": "1.1.0",
+  "scrapers": [
+    {
+      "id": "bingr",
+      "name": "⚡ Bingr Multi-Source",
+      "description": "Multi-source streaming provider for movies, TV shows, and anime aggregated from Bingr endpoints with multi-audio support",
+      "version": "1.6.1",
+      "author": "ModFlix Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/bingr.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "hi",
+        "multi"
+      ],
+      "logo": "https://img.icons8.com/color/96/film-reel.png"
+    },
+    {
+      "id": "net77",
+      "name": "🌐 NetMirror (Net77)",
+      "description": "Multi-OTT streaming provider aggregating adaptive master HLS streams from Netflix, Prime Video, and Hotstar with multi-audio",
+      "version": "1.6.1",
+      "author": "ModFlix Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/net77.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "es",
+        "fr",
+        "de",
+        "ja",
+        "multi"
+      ],
+      "logo": "https://net77.cc/favicon.ico"
+    },
+    {
+      "id": "castle",
+      "name": "🏰 Castle VIP Streams",
+      "description": "Direct Castle VIP Bollywood, Hollywood & TV series in 1080p with Multi-Audio (Hindi, English, Tamil, Telugu, etc.)",
+      "version": "1.6.2",
+      "author": "ModFlix Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/castle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te"
+      ],
+      "logo": "https://img.icons8.com/color/96/castle.png"
+    },
+    {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "description": "Direct links via MovieBlast API with multi-language support",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movieblast.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "te",
+        "hi",
+        "en"
+      ],
+      "logo": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/movieblast.png"
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "HDHub4u (new17.hdhub4u.cl + Pingora search + HubCloud/HubDrive/PixelDrain) multi-language provider",
+      "version": "1.2.0",
+      "author": "Eclipsia (adapted for Nuvio-IN)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=new17.hdhub4u.cl&sz=128"
+    },
+    {
+      "id": "cinezo",
+      "name": "Cinezo",
+      "description": "Cinezo (cinezo.gd) VidNest + ScreenScape servers: Hindi dubs, multi-audio and English up to 4K, with subtitles. Hindi first; every link is checked.",
+      "version": "1.0.12",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cinezo.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinezo.gd&sz=128"
+    },
+    {
+      "id": "hdmovie2",
+      "name": "🎬 HDMovie2",
+      "description": "Bollywood & Hindi Dubbed Movies (hdmovie2a.asia + hdm2.biz HLS)",
+      "version": "1.1.0",
+      "author": "Kabir (updated for Nuvio-IN)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/hdmovie2.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "logo": "https://i.postimg.cc/bJnfnzHS/hdmovie2.png"
+    },
+    {
+      "id": "hicine",
+      "name": "HiCine",
+      "description": "HiCine (hicine.biz JSON API): Hollywood, Bollywood, K-Drama and anime movies and series, dual audio Hindi, up to 4K via FSL/PixelDrain/G-Direct",
+      "version": "1.4.0",
+      "author": "Eclipsia (adapted for Nuvio-IN)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hicine.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hicine.biz&sz=128"
+    },
+    {
+      "id": "histream",
+      "name": "HiStream",
+      "description": "HiStream (histream.lol) player servers: Hindi first, then English, Tamil and Telugu; Bollywood, Hindi series and platform originals. Every link is checked before it is shown.",
+      "version": "1.0.8",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/histream.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ko",
+        "ja"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=histream.lol&sz=128"
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive (new5.moviesdrive.cyou) multi-audio streaming via HubCloud/Gamerxyt/PixelDrain",
+      "version": "1.8.1",
+      "author": "Eclipsia (adapted for Nuvio-IN)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "bn",
+        "ta",
+        "te"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=new5.moviesdrive.cyou&sz=128"
+    },
+    {
+      "id": "nxsha",
+      "name": "Nxsha",
+      "description": "Nxsha (nxsha.space): pure-JS AES/MD5 direct backend query across Citadel, Nitro, CastVid and multi-audio servers",
+      "version": "1.1.0",
+      "author": "Eclipsia (adapted for Nuvio-IN)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nxsha.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=nxsha.space&sz=128"
+    },
+    {
+      "id": "rivestream",
+      "name": "RiveStream",
+      "description": "RiveStream (rivestream.ru) - TMDB-powered catalog of movies and TV shows, streamed from rivestream's server backends (Citadel, Prvibd, River, Kutti, Gbru, HindiSk) plus MhPly, AwsPly, VidPi and HDHub as fallbacks. Hindi audio is listed first, then English, Tamil, Telugu, Urdu, Malayalam and Bengali.",
+      "version": "1.0.8",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/rivestream.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ur",
+        "ml",
+        "bn"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=rivestream.ru&sz=128"
+    },
+    {
+      "id": "screenscape",
+      "name": "ScreenScape",
+      "description": "ScreenScape (screenscape.me) Scape servers: 30+ servers per title (Hindi dubs, Nitro multi-audio, Citadel, 4K-Hub…). Hindi first; every link is checked.",
+      "version": "1.0.10",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/screenscape.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ko",
+        "ja"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=screenscape.me&sz=128"
+    },
+    {
+      "id": "ssrmovies",
+      "name": "SSR Movies",
+      "description": "SSR Movies (ssrmovies.surf) - Hindi dubbed and dual audio movies, Bollywood, Hollywood, web series, TV and WWE shows in 480p to 4K. Daily shows list every episode by date. Streams come from Watch (HLS), HubCloud, GDFlix and Direct-Cloud mirrors resolved to direct files.",
+      "version": "1.0.6",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/ssrmovies.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=ssrmovies.garden&sz=128"
+    },
+    {
+      "id": "vidbox",
+      "name": "Vidbox",
+      "description": "Vidbox (vidbox.vc) - TMDB catalog of movies and TV shows with Nxsha multi-language servers. Hindi audio first, then English, Tamil, Telugu, Urdu, Malayalam and Bengali. Every link is checked before it is shown.",
+      "version": "1.0.8",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidbox.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ur",
+        "ml",
+        "bn"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidbox.vc&sz=128"
+    },
+    {
+      "id": "cinejoy",
+      "name": "Cinejoy",
+      "description": "Cinejoy (cinejoy.pk) multi-server adaptive HLS streams up to 2160p with subtitles",
+      "version": "1.6.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cinejoy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinejoy.pk&sz=128"
+    },
+    {
+      "id": "vidnest",
+      "name": "VidNest",
+      "description": "VidNest (vidnest.fun) multi-server HLS and direct streams with English, Hindi, Tamil, Telugu, Spanish, and anime support",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidnest.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "ja",
+        "es"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidnest.fun&sz=128"
+    },
+    {
+      "id": "movielinkbd",
+      "name": "MovieLinkBD",
+      "description": "MovieLinkBD (movielinkbd.de) South Asian & Hollywood direct MP4/HLS streams up to 2160p",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movielinkbd.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "bn"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=movielinkbd.de&sz=128"
+    },
+    {
+      "id": "play4u",
+      "name": "Play4u",
+      "description": "Play4u (play4u.org) regional multi-dubbed HLS 1080p+ streams (Hindi, Tamil, Telugu, Malayalam, Kannada)",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/play4u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "kn"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=play4u.org&sz=128"
+    },
+    {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "description": "Vidlink (vidlink.pro) fast encrypted TMDB API streams up to 1080p",
+      "version": "2.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidlink.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidlink.pro&sz=128"
+    }
+  ]
+}
